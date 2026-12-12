@@ -12,6 +12,15 @@ We include systems that decide what evidence to acquire from surgical video, inv
 
 **Link** lists GitHub repositories, datasets, or project pages separately. `—` means no link was verified.
 
+![Bar chart: 9 offline and intraoperative, 2 streaming, 22 benchmarks, 19 related work. Pie chart: 5 with verified open-source licensing, 17 with public code under other or unclear licensing, 30 without verified public code.](assets/scope-overview.svg)
+
+<sub>Counts are per entry. Open source requires verified public implementation, evaluation, or tool code under an OSI-approved license that applies to that code. A project page, public dataset, or README alone does not count.</sub>
+
+<!-- scope-code-status
+osi-open: ["ORena SAVE FOCUS","SURGENT","SurgMLLM","SurgMotion","Surgical-VQLA"]
+public-other-or-unclear: ["MONAI Surgical Agent Framework","SurgAgent","Surg4D","SurgRAW","SurgCoTBench","EndoSCOP-V","Colon-Bench","PitVQA-Anticipation","SurgBench-P / SurgBench-E","SurgAgent-Track","SUREON","EndoCogniAgent","PitVQA","SurgLQA","SurgViVQA","EndoChat","Surgical-VQA"]
+-->
+
 ## 1. Offline and intraoperative agents
 
 | Short name | Title | Source | Video access / actions | Link | Paper |
@@ -21,7 +30,7 @@ We include systems that decide what evidence to acquire from surgical video, inv
 | MedScope | Incentivizing “Think with Videos” for Clinical Reasoning via Coarse-to-Fine Tool Calling | arXiv, 2026 | Iterative coarse-to-fine tool calls to locate and verify evidence in long clinical procedures; workflow generalizes beyond surgery. Implementation release pending on the project repository. | [💻 GitHub](https://github.com/SII-WenjieLisjtu/MedScope) | [\[Paper\]](https://arxiv.org/abs/2602.13332) |
 | SurgEye | Instruction Tuning-Free Perception-Reasoning Framework for Surgical Scene Understanding | arXiv, 2026 | Calls perception specialists and queries temporal memory for evidence | — | [\[Paper\]](https://arxiv.org/abs/2611.04012) |
 | MedClaw | Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning | arXiv, 2026 | Offline neurosurgery review; orchestrates frame inspection and cropping through visual workers | [🌐 Project](https://fyycs.github.io/medclaw/) | [\[Paper\]](https://arxiv.org/abs/2608.14015) |
-| Surg4D | A 4D Representation for Training-Free Agentic Reasoning from Monocular Laparoscopic Video | arXiv, 2026 | Offline laparoscopic reasoning using tools over explicit spatial and temporal representations | [🌐 Project](https://tum-ai.github.io/surg4d/) | [\[Paper\]](https://arxiv.org/abs/2604.00867) |
+| Surg4D | A 4D Representation for Training-Free Agentic Reasoning from Monocular Laparoscopic Video | arXiv, 2026 | Offline laparoscopic reasoning using tools over explicit spatial and temporal representations | [💻 GitHub](https://github.com/tum-ai/surg4d) · [🌐 Project](https://tum-ai.github.io/surg4d/) | [\[Paper\]](https://arxiv.org/abs/2604.00867) |
 | SurgRAW | Multi-Agent Workflow with Chain-of-Thought Reasoning for Surgical Intelligence | IEEE RA-L, 2026 | Coordinates specialized reasoning agents over robotic surgical video and knowledge | [💻 GitHub](https://github.com/jinlab-imvr/SurgRAW) | [\[Paper\]](https://arxiv.org/abs/2503.10265) |
 | SurgicalVLM-Agent | Towards an Interactive AI Co-Pilot for Pituitary Surgery | arXiv, 2025 | Intraoperative co-pilot; plans and delegates tasks including anatomical analysis and surgical VQA. No causal streaming claim here. | [📦 Data](https://drive.google.com/drive/folders/1FEyg2s0NpHvn_OnQHElkMyLs6TR4gyGd?usp=drive_link) | [\[Paper\]](https://arxiv.org/abs/2503.09474) |
 | CSAP-Assist | Instrument-Agent Dialogue Empowered Vision-Language Models for Collaborative Surgical Action Planning | MICCAI, 2025 | Surgical planning from visual observations and history; central and instrument agents refine a proposed plan. Not a video-search QA agent. | [💻 GitHub](https://github.com/einnullnull/Collaborative-Surgical-Action-Planning-Assist) | [\[Paper\]](https://papers.miccai.org/miccai-2025/0199-Paper0427.html) |
