@@ -4,11 +4,11 @@
 
 A curated list of papers, code, and benchmarks for agents that actively inspect surgical video.
 
-[Offline and intraoperative agents](#1-offline-and-intraoperative-agents) · [Streaming agents](#2-streaming-agents) · [Benchmarks](#3-benchmarks) · [Adjacent baselines](#4-adjacent-baselines)
+[Offline and intraoperative agents](#1-offline-and-intraoperative-agents) · [Streaming agents](#2-streaming-agents) · [Benchmarks](#3-benchmarks) · [Related Work](#4-related-work)
 
 ## Scope
 
-We include systems that decide what evidence to acquire from surgical video, invoke specialized tools, or coordinate multiple evidence-gathering steps. We distinguish **offline** access to pre-recorded evidence, **intraoperative** use cases without a verified causal streaming protocol, and **streaming** evaluation where future frames are unavailable. Single-pass VQA and passive video understanding belong in adjacent baselines, not in the agent tables.
+We include systems that decide what evidence to acquire from surgical video, invoke specialized tools, or coordinate multiple evidence-gathering steps. We distinguish **offline** access to pre-recorded evidence, **intraoperative** use cases without a verified causal streaming protocol, and **streaming** evaluation where future frames are unavailable. Single-pass VQA and passive video understanding belong in Related Work, not in the agent tables.
 
 **Link** lists GitHub repositories, datasets, or project pages separately. `—` means no link was verified.
 
@@ -40,7 +40,7 @@ This section is reserved for methods with an explicit online protocol that limit
 | SurgCoT | Advancing Spatiotemporal Reasoning in Surgical Videos through a Chain-of-Thought Benchmark | CVPR, 2026 | Tests evidence grounding and fine-grained temporal reasoning. Distinct from SurgRAW's SurgCoTBench. | [💻 GitHub](https://github.com/CVI-SZU/SurgCoT) | [\[Paper\]](https://arxiv.org/abs/2604.20319) |
 | SurgVLM-Bench | SurgVLM: A Large Vision-Language Model and Systematic Evaluation Benchmark for Surgical Intelligence | arXiv, 2025 | General surgical VLM evaluation; a perception and reasoning reference, not an interactive tool-use benchmark | [💻 GitHub](https://github.com/jinlab-imvr/SurgVLM) | [\[Paper\]](https://arxiv.org/abs/2506.02555) |
 
-## 4. Adjacent baselines
+## 4. Related Work
 
 | Short name | Title | Source | Why it is useful | Link | Paper |
 |---|---|---|---|---|---|
