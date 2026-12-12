@@ -4,7 +4,7 @@
 
 A curated list of papers, code, and benchmarks for agents that actively inspect surgical video.
 
-[Offline and intraoperative agents](#1-offline-and-intraoperative-agents) · [Streaming agents](#2-streaming-agents) · [Benchmarks](#3-benchmarks) · [Adjacent baselines](#4-adjacent-baselines) · [Contributing](#contributing)
+[Offline and intraoperative agents](#1-offline-and-intraoperative-agents) · [Streaming agents](#2-streaming-agents) · [Benchmarks](#3-benchmarks) · [Adjacent baselines](#4-adjacent-baselines)
 
 ## Scope
 
@@ -53,8 +53,3 @@ This section is reserved for methods with an explicit online protocol that limit
 | Surgical-VQLA | [Transformer with Gated Vision-Language Embedding for Visual Question Localized-Answering in Robotic Surgery](https://arxiv.org/abs/2305.11692) | ICRA, 2023 | Single-frame question answering with localized answers; perception baseline only | [Author code](https://github.com/longbai1006/Surgical-VQLA) |
 | Surgical-VQA | [Visual Question Answering in Surgical Scenes using Transformer](https://arxiv.org/abs/2206.11053) | MICCAI, 2022 | Early image-level surgical VQA baseline; no active video search | [Author code](https://github.com/lalithjets/Surgical_VQA) |
 
-## Contributing
-
-Use an author paper, publisher page, or official project for each entry. Link code separately from demos, datasets, and project pages. Include the actions the method actually takes and, for streaming work, cite evidence of the no-future-frame constraint. Deduplicate conference publications, preprints, and code releases of the same work.
-
-Layout inspired by [ADA4MIA](https://github.com/whq-xxh/ADA4MIA). Last curated: 2026-12-12.
