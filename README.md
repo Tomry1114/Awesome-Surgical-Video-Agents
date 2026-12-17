@@ -12,12 +12,12 @@ We include systems that decide what evidence to acquire from surgical video, inv
 
 **Link** lists GitHub repositories, datasets, or project pages separately. `—` means no link was verified.
 
-![Bar chart: 10 offline and intraoperative, 2 streaming, 24 benchmarks, 27 related work. Pie chart: 9 with verified open-source licensing, 21 with public code under other or unclear licensing, 33 without verified public code.](assets/scope-overview.svg)
+![Bar chart: 10 offline and intraoperative, 2 streaming, 24 benchmarks, 29 related work. Pie chart: 10 with verified open-source licensing, 21 with public code under other or unclear licensing, 34 without verified public code.](assets/scope-overview.svg)
 
 <sub>Counts are per entry. Open source requires verified public implementation, evaluation, or tool code under an OSI-approved license that applies to that code. A project page, public dataset, or README alone does not count.</sub>
 
 <!-- scope-code-status
-osi-open: ["ORena SAVE FOCUS","SURGENT","SurgMLLM","SurgMotion","Surgical-VQLA","SurgAgent","SurgLaVi / SurgCLIP","SurgQ-VLM","DISCOVR"]
+osi-open: ["ORena SAVE FOCUS","SURGENT","SurgMLLM","SurgMotion","Surgical-VQLA","SurgAgent","SurgLaVi / SurgCLIP","SurgQ-VLM","DISCOVR","SurgBoardBench"]
 public-other-or-unclear: ["MONAI Surgical Agent Framework","Surg4D","SurgRAW","SurgCoTBench","EndoSCOP-V","Colon-Bench","PitVQA-Anticipation","SurgBench-P / SurgBench-E","SurgAgent-Track","SUREON","EndoCogniAgent","PitVQA","SurgLQA","SurgViVQA","EndoChat","Surgical-VQA","EndoDiffVQA","SurgClip (keyframe retrieval)","SurgicalVLM-Agent","SAGES CVS Challenge","PercEVA-CVS"]
 -->
 
@@ -76,6 +76,8 @@ public-other-or-unclear: ["MONAI Surgical Agent Framework","Surg4D","SurgRAW","S
 
 | Short name | Title | Source | Why it is useful | Link | Paper |
 |---|---|---|---|---|---|
+| SurgBoardBench | SurgBoardBench: A Multimodal Benchmark of Surgical Knowledge Work Across the Course of the Surgical Patient | arXiv, 2026 | Stage-wise multimodal evaluation across 60 cases and 12 specialties. Clips are supplied as timestamped stills; no model-driven search. Test access is controlled and test rubrics are withheld. | [💻 GitHub](https://github.com/SeldingerMed/surgboardbench) | [\[Paper\]](https://arxiv.org/abs/2612.19135) |
+| MedHorizon-SAGE | MedHorizon-SAGE: Sampling Evidence Units and Grounding Answers for Long Medical Video Understanding | arXiv, 2026 | Offline question-guided baseline that ranks full-video intervals and refines local frames before a single QA pass. At the same reader and 64-frame input budget it improves evidence hits and QA over uniform sampling. | — | [\[Paper\]](https://arxiv.org/abs/2612.16963) |
 | PercEVA-CVS | Annotation-Efficient Critical View of Safety Assessment with Vision Foundation Models | MICCAI SafeSurg, 2026 | Fixed keyframe-centered temporal aggregation for CVS assessment. On SAGES the frame-only to temporal comparison was 63.3 to 65.1 mAP (p=0.091); no learned tool dispatch. | [💻 GitHub](https://github.com/BCV-Uniandes/PercEVA-CVS) | [\[Paper\]](https://papers.miccai.org/miccai-2026-sat/SafeSurg_021.html) |
 | DISCOVR | DISCOVR-SEGMENT and DISCOVR-PROCEDURE | ORena SAVE FOCUS 2026 | Fixed offline search baseline: a predicted time drives a whole-video to 20-minute to 100-second cascade on single-timestamp Procedure questions. No learned tool selection. | [💻 GitHub](https://github.com/mdivyanshu97/orena-focus-procedure) · [🌐 Project](https://mdivyanshu97.github.io/orena/) | — |
 | MemSurg | Remembering to Reason: Structured Memory for Scene and Workflow Understanding in Robot-Assisted Surgery | arXiv, 2026 | Supplied task type selects recent or entity-linked records for single-pass answering. Video-wide motion normalization makes the evaluated pipeline retrospective. | — | [\[Paper\]](https://arxiv.org/abs/2611.10917) |
