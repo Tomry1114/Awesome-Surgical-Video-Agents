@@ -12,12 +12,12 @@ We include systems that decide what evidence to acquire from surgical video, inv
 
 **Link** lists GitHub repositories, datasets, or project pages separately. `—` means no link was verified.
 
-![Bar chart: 10 offline and intraoperative, 2 streaming, 24 benchmarks, 29 related work. Pie chart: 10 with verified open-source licensing, 21 with public code under other or unclear licensing, 34 without verified public code.](assets/scope-overview.svg)
+![Bar chart: 10 offline and intraoperative, 2 streaming, 25 benchmarks, 29 related work. Pie chart: 11 with verified open-source licensing, 21 with public code under other or unclear licensing, 34 without verified public code.](assets/scope-overview.svg)
 
 <sub>Counts are per entry. Open source requires verified public implementation, evaluation, or tool code under an OSI-approved license that applies to that code. A project page, public dataset, or README alone does not count.</sub>
 
 <!-- scope-code-status
-osi-open: ["ORena SAVE FOCUS","SURGENT","SurgMLLM","SurgMotion","Surgical-VQLA","SurgAgent","SurgLaVi / SurgCLIP","SurgQ-VLM","DISCOVR","SurgBoardBench"]
+osi-open: ["ORena SAVE FOCUS","SURGENT","SurgMLLM","SurgMotion","Surgical-VQLA","SurgAgent","SurgLaVi / SurgCLIP","SurgQ-VLM","DISCOVR","SurgBoardBench","STABench"]
 public-other-or-unclear: ["MONAI Surgical Agent Framework","Surg4D","SurgRAW","SurgCoTBench","EndoSCOP-V","Colon-Bench","PitVQA-Anticipation","SurgBench-P / SurgBench-E","SurgAgent-Track","SUREON","EndoCogniAgent","PitVQA","SurgLQA","SurgViVQA","EndoChat","Surgical-VQA","EndoDiffVQA","SurgClip (keyframe retrieval)","SurgicalVLM-Agent","SAGES CVS Challenge","PercEVA-CVS"]
 -->
 
@@ -47,6 +47,7 @@ public-other-or-unclear: ["MONAI Surgical Agent Framework","Surg4D","SurgRAW","S
 
 | Short name | Title | Source | What it evaluates | Link | Paper |
 |---|---|---|---|---|---|
+| STABench | Benchmarking vision-language models for surgical action anticipation | arXiv, 2026 | Predicts the next segment’s concurrent instrument–verb–target triplets from preceding frames and workflow history. Includes 7,120 examples from two procedures; no target or later frames in the input. Offline anticipation benchmark, not a streaming agent. | [💻 GitHub](https://github.com/vios-s/STABench) · [📦 Data](https://github.com/vios-s/STABench/tree/main/data) | [\[Paper\]](https://arxiv.org/abs/2612.24762) |
 | SAGES CVS Challenge | The SAGES Critical View of Safety Challenge: A Global Benchmark for AI-Assisted Surgical Quality Assessment | Medical Image Analysis, 2026 | Three independent ratings per criterion every five seconds across 1,000 pre-cut 90-second cholecystectomy clips. Tests criterion recognition and agreement, not full-video evidence search. | [📦 Data](https://huggingface.co/datasets/CAMMA-public/SAGES_CVS_Challenge_2024) · [🧪 Eval](https://huggingface.co/datasets/CAMMA-public/SAGES_CVS_Challenge_2024#code-and-baselines) | [\[Paper\]](https://doi.org/10.1016/j.media.2026.104401) |
 | EndoDiffVQA | EndoComparer: Comparative Surgical Video Question Answering with Pseudo-Siamese Visual Adaptation and Perceive-then-Compare Reasoning | arXiv, 2026 | Tests cross-case comparison using two surgical clips; swap controls check if answers track clip order. Not a streaming evaluation. | [💻 GitHub](https://github.com/CAMMA-public/endocomparer) · [📦 Data](https://huggingface.co/datasets/ethanshili/EndoDiffVQA) | [\[Paper\]](https://arxiv.org/abs/2611.19578) |
 | EndoSCOP-V | A Multi-Turn Video Understanding Evaluation Framework for Multimodal Models in Endoscopy Reporting and Clinical Reasoning | arXiv, 2026 | Multi-turn reasoning and reporting over endoscopy and colonoscopy videos; tests evidential consistency across questions. | [💻 GitHub](https://github.com/abhi25t/EndoSCOP-V) · [📦 Data](https://doi.org/10.7910/DVN/HRHPEX) | [\[Paper\]](https://arxiv.org/abs/2611.10626) |
