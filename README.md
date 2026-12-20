@@ -12,7 +12,7 @@ We include systems that decide what evidence to acquire from surgical video, inv
 
 **Link** lists GitHub repositories, datasets, or project pages separately. `—` means no link was verified.
 
-![Bar chart: 10 offline and intraoperative, 2 streaming, 25 benchmarks, 30 related work. Pie chart: 11 with verified open-source licensing, 21 with public code under other or unclear licensing, 35 without verified public code.](assets/scope-overview.svg)
+![Bar chart: 10 offline and intraoperative, 2 streaming, 25 benchmarks, 31 related work. Pie chart: 11 with verified open-source licensing, 21 with public code under other or unclear licensing, 36 without verified public code.](assets/scope-overview.svg)
 
 <sub>Counts are per entry. Open source requires verified public implementation, evaluation, or tool code under an OSI-approved license that applies to that code. A project page, public dataset, or README alone does not count.</sub>
 
@@ -78,6 +78,7 @@ public-other-or-unclear: ["MONAI Surgical Agent Framework","Surg4D","SurgRAW","S
 | Short name | Title | Source | Why it is useful | Link | Paper |
 |---|---|---|---|---|---|
 | SurGo-R1 / SurGoDB | Contextual Reasoning and Modeling for the Operative Zone in Surgical Videos | arXiv, 2026 | Single-frame cholecystectomy baseline: predicts the operative step, looks up its definition, and localizes the operative zone. The benchmark penalizes correct boxes under the wrong step; no adaptive video retrieval or streaming evaluation. | [🌐 Project](https://github.com/jinlab-imvr/SurGo-R1) | [\[Paper\]](https://arxiv.org/abs/2602.21706v2) |
+| Rollout or Routine? | Rollout or Routine? A Frozen V-JEPA Predictor versus Workflow Priors for Surgical Step Anticipation | arXiv, 2026 | Offline GraSP baseline: probes observed clip features, predicted tokens, and a token-matched control against current-step workflow priors. Future tokens change macro-F1 by less than one point in the primary comparison; not an adaptive video agent. | [📦 Data](https://github.com/BCV-Uniandes/GraSP#grasp) | [\[Paper\]](https://arxiv.org/abs/2612.23371) |
 | SurgBoardBench | SurgBoardBench: A Multimodal Benchmark of Surgical Knowledge Work Across the Course of the Surgical Patient | arXiv, 2026 | Stage-wise multimodal evaluation across 60 cases and 12 specialties. Clips are supplied as timestamped stills; no model-driven search. Test access is controlled and test rubrics are withheld. | [💻 GitHub](https://github.com/SeldingerMed/surgboardbench) | [\[Paper\]](https://arxiv.org/abs/2612.19135) |
 | MedHorizon-SAGE | MedHorizon-SAGE: Sampling Evidence Units and Grounding Answers for Long Medical Video Understanding | arXiv, 2026 | Offline question-guided baseline that ranks full-video intervals and refines local frames before a single QA pass. At the same reader and 64-frame input budget it improves evidence hits and QA over uniform sampling. | — | [\[Paper\]](https://arxiv.org/abs/2612.16963) |
 | PercEVA-CVS | Annotation-Efficient Critical View of Safety Assessment with Vision Foundation Models | MICCAI SafeSurg, 2026 | Fixed keyframe-centered temporal aggregation for CVS assessment. On SAGES the frame-only to temporal comparison was 63.3 to 65.1 mAP (p=0.091); no learned tool dispatch. | [💻 GitHub](https://github.com/BCV-Uniandes/PercEVA-CVS) | [\[Paper\]](https://papers.miccai.org/miccai-2026-sat/SafeSurg_021.html) |
