@@ -12,12 +12,12 @@ We include systems that decide what evidence to acquire from surgical video, inv
 
 **Link** lists GitHub repositories, datasets, or project pages separately. `—` means no link was verified.
 
-![Bar chart: 10 offline and intraoperative, 2 streaming, 27 benchmarks, 31 related work. Pie chart: 13 with verified open-source licensing, 21 with public code under other or unclear licensing, 36 without verified public code.](assets/scope-overview.svg)
+![Bar chart: 10 offline and intraoperative, 2 streaming, 28 benchmarks, 31 related work. Pie chart: 14 with verified open-source licensing, 21 with public code under other or unclear licensing, 36 without verified public code.](assets/scope-overview.svg)
 
 <sub>Counts are per entry. Open source requires verified public implementation, evaluation, or tool code under an OSI-approved license that applies to that code. A project page, public dataset, or README alone does not count.</sub>
 
 <!-- scope-code-status
-osi-open: ["ORena SAVE FOCUS","SURGENT","SurgMLLM","SurgMotion","Surgical-VQLA","SurgAgent","SurgLaVi / SurgCLIP","SurgQ-VLM","DISCOVR","SurgBoardBench","STABench","ESD-BleedBench","TACTUS"]
+osi-open: ["ORena SAVE FOCUS","SURGENT","SurgMLLM","SurgMotion","Surgical-VQLA","SurgAgent","SurgLaVi / SurgCLIP","SurgQ-VLM","DISCOVR","SurgBoardBench","STABench","ESD-BleedBench","TACTUS","LASANA"]
 public-other-or-unclear: ["MONAI Surgical Agent Framework","Surg4D","SurgRAW","SurgCoTBench","EndoSCOP-V","Colon-Bench","PitVQA-Anticipation","SurgBench-P / SurgBench-E","SurgAgent-Track","SUREON","EndoCogniAgent","PitVQA","SurgLQA","SurgViVQA","EndoChat","Surgical-VQA","EndoDiffVQA","SurgClip (keyframe retrieval)","SurgicalVLM-Agent","SAGES CVS Challenge","PercEVA-CVS"]
 -->
 
@@ -47,6 +47,7 @@ public-other-or-unclear: ["MONAI Surgical Agent Framework","Surg4D","SurgRAW","S
 
 | Short name | Title | Source | What it evaluates | Link | Paper |
 |---|---|---|---|---|---|
+| LASANA | A benchmark for video-based laparoscopic skill analysis and assessment | arXiv, 2026 | Evaluates laparoscopic skill and video-level error recognition on 1,270 stereo box-trainer recordings with participant-held-out splits. Not patient surgery, event localization, or a streaming evaluation. | [💻 GitLab](https://gitlab.com/nct_tso_public/LASANA/lasana) · [📦 Data](https://huggingface.co/datasets/nct-tso/lasana) | [\[Paper\]](https://arxiv.org/abs/2602.09927v2) |
 | ESD-BleedBench | A Hierarchical Multimodal Dataset and Benchmark for Bleeding Management in Endoscopic Submucosal Dissection Videos | Project release, 2026 | Evaluates bleeding-source point localization, temporal grounding, QA and short-horizon anticipation across 16 tasks and 22 patients. Inputs are supplied; clinical media and annotations require authorized access. | [💻 GitHub](https://github.com/lofrienger/ESD-BleedBench/releases/tag/v1.0.0) · [🌐 Project](https://lofrienger.github.io/ESD-BleedBench/) | — |
 | TACTUS | Unifying Surgical Action Understanding in Time and Space | arXiv, 2026 | Evaluates tool–action recognition, temporal windows, tool keypoints and tissue contact on 22,995 pre-cut action clips. Tests supplied clips, not active evidence acquisition. | [💻 GitHub](https://github.com/Ruifreddie/TACTUS) · [📦 Data](https://huggingface.co/datasets/hding2455/TACTUS) | [\[Paper\]](https://arxiv.org/abs/2611.31956) |
 | STABench | Benchmarking vision-language models for surgical action anticipation | arXiv, 2026 | Predicts the next segment’s concurrent instrument–verb–target triplets from preceding frames and workflow history. Includes 7,120 examples from two procedures; no target or later frames in the input. Offline anticipation benchmark, not a streaming agent. | [💻 GitHub](https://github.com/vios-s/STABench) · [📦 Data](https://github.com/vios-s/STABench/tree/main/data) | [\[Paper\]](https://arxiv.org/abs/2612.24762) |
