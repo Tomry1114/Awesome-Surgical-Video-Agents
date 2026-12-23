@@ -12,7 +12,7 @@ We include systems that decide what evidence to acquire from surgical video, inv
 
 **Link** lists GitHub repositories, datasets, or project pages separately. `—` means no link was verified.
 
-![Bar chart: 10 offline and intraoperative, 2 streaming, 28 benchmarks, 31 related work. Pie chart: 14 with verified open-source licensing, 21 with public code under other or unclear licensing, 36 without verified public code.](assets/scope-overview.svg)
+![Bar chart: 10 offline and intraoperative, 2 streaming, 29 benchmarks, 31 related work. Pie chart: 14 with verified open-source licensing, 21 with public code under other or unclear licensing, 37 without verified public code.](assets/scope-overview.svg)
 
 <sub>Counts are per entry. Open source requires verified public implementation, evaluation, or tool code under an OSI-approved license that applies to that code. A project page, public dataset, or README alone does not count.</sub>
 
@@ -47,6 +47,7 @@ public-other-or-unclear: ["MONAI Surgical Agent Framework","Surg4D","SurgRAW","S
 
 | Short name | Title | Source | What it evaluates | Link | Paper |
 |---|---|---|---|---|---|
+| PRISM / JHU-Rhexis-VideoQA | Seeing Is Not Understanding: Where Vision-Language Models Fall Short in Surgical Video Analysis | arXiv, 2026 | Tests selection of all correct statements across six reasoning levels on 799 pre-cut capsulorhexis video–question pairs from 19 operations, including a no-video control. No interactive retrieval; annotation release pending. | — | [\[Paper\]](https://arxiv.org/abs/2612.32050) |
 | LASANA | A benchmark for video-based laparoscopic skill analysis and assessment | arXiv, 2026 | Evaluates laparoscopic skill and video-level error recognition on 1,270 stereo box-trainer recordings with participant-held-out splits. Not patient surgery, event localization, or a streaming evaluation. | [💻 GitLab](https://gitlab.com/nct_tso_public/LASANA/lasana) · [📦 Data](https://huggingface.co/datasets/nct-tso/lasana) | [\[Paper\]](https://arxiv.org/abs/2602.09927v2) |
 | ESD-BleedBench | A Hierarchical Multimodal Dataset and Benchmark for Bleeding Management in Endoscopic Submucosal Dissection Videos | Project release, 2026 | Evaluates bleeding-source point localization, temporal grounding, QA and short-horizon anticipation across 16 tasks and 22 patients. Inputs are supplied; clinical media and annotations require authorized access. | [💻 GitHub](https://github.com/lofrienger/ESD-BleedBench/releases/tag/v1.0.0) · [🌐 Project](https://lofrienger.github.io/ESD-BleedBench/) | — |
 | TACTUS | Unifying Surgical Action Understanding in Time and Space | arXiv, 2026 | Evaluates tool–action recognition, temporal windows, tool keypoints and tissue contact on 22,995 pre-cut action clips. Tests supplied clips, not active evidence acquisition. | [💻 GitHub](https://github.com/Ruifreddie/TACTUS) · [📦 Data](https://huggingface.co/datasets/hding2455/TACTUS) | [\[Paper\]](https://arxiv.org/abs/2611.31956) |
