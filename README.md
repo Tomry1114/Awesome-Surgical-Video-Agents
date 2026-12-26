@@ -12,12 +12,12 @@ We include systems that decide what evidence to acquire from surgical video, inv
 
 **Link** lists GitHub repositories, datasets, or project pages separately. `—` means no link was verified.
 
-![Bar chart: 10 offline and intraoperative, 2 streaming, 29 benchmarks, 33 related work. Pie chart: 15 with verified open-source licensing, 21 with public code under other or unclear licensing, 38 without verified public code.](assets/scope-overview.svg)
+![Bar chart: 10 offline and intraoperative, 2 streaming, 29 benchmarks, 35 related work. Pie chart: 16 with verified open-source licensing, 21 with public code under other or unclear licensing, 39 without verified public code.](assets/scope-overview.svg)
 
 <sub>Counts are per entry. Open source requires verified public implementation, evaluation, or tool code under an OSI-approved license that applies to that code. A project page, public dataset, or README alone does not count.</sub>
 
 <!-- scope-code-status
-osi-open: ["ORena SAVE FOCUS","SURGENT","SurgMLLM","SurgMotion","Surgical-VQLA","SurgAgent","SurgLaVi / SurgCLIP","SurgQ-VLM","DISCOVR","SurgBoardBench","STABench","ESD-BleedBench","TACTUS","LASANA","Validation Pitfalls"]
+osi-open: ["ORena SAVE FOCUS","SURGENT","SurgMLLM","SurgMotion","Surgical-VQLA","SurgAgent","SurgLaVi / SurgCLIP","SurgQ-VLM","DISCOVR","SurgBoardBench","STABench","ESD-BleedBench","TACTUS","LASANA","Validation Pitfalls","hudini"]
 public-other-or-unclear: ["MONAI Surgical Agent Framework","Surg4D","SurgRAW","SurgCoTBench","EndoSCOP-V","Colon-Bench","PitVQA-Anticipation","SurgBench-P / SurgBench-E","SurgAgent-Track","SUREON","EndoCogniAgent","PitVQA","SurgLQA","SurgViVQA","EndoChat","Surgical-VQA","EndoDiffVQA","SurgClip (keyframe retrieval)","SurgicalVLM-Agent","SAGES CVS Challenge","PercEVA-CVS"]
 -->
 
@@ -81,6 +81,8 @@ public-other-or-unclear: ["MONAI Surgical Agent Framework","Surg4D","SurgRAW","S
 
 | Short name | Title | Source | Why it is useful | Link | Paper |
 |---|---|---|---|---|---|
+| hudini | hudini: Recovering da Vinci Xi System State from the Heads-Up Display in Surgical Video | AE-CAI (MICCAI Workshop), 2026 | Extracts timestamped instrument identities, arm activity and pedal events from visible Xi overlays using OCR, detection and correction rules. Retrospective metadata tool; not a general video-QA agent. | [💻 GitHub](https://github.com/claasdeboer/hudini) · [📦 Data](https://huggingface.co/datasets/nct-tso/hudini-annotations) | [\[Paper\]](https://arxiv.org/abs/2612.30969) |
+| IntervalSup-PB | IntervalSup-PB: Reliability-Aware Learning from Coarse Temporal Annotations for Online Colonoscopy Inspection Assessment | arXiv, 2026 | Fuses causal state predictions and retrieves training prototypes to refine brief inspection interruptions while bounding cumulative time drift. Within a supplied withdrawal window, decisions use only current and past observations (§3.1); whole-procedure localization is offline. | — | [\[Paper\]](https://arxiv.org/abs/2612.24677) |
 | Validation Pitfalls | Current validation practice undermines surgical AI development | Nature Biomedical Engineering, 2026 | Reanalyses surgical benchmark results, including HeiCo–FOCUS temporal grounding, using graded errors and case-aware statistics. Analysis notebooks are released; individual challenge result tables are restricted. | [💻 GitHub](https://github.com/IMSY-DKFZ/metrics-reloaded-surgery-pitfalls) | [\[Paper\]](https://doi.org/10.1038/s41551-026-01841-1) |
 | MVR-VQA / TMVP-VQA | Towards video-based visual question answering for endoscopic mitral valve repair | EHJ Digital Health (conference abstract), 2026 | Cardiac-surgery clip classification reference using a video encoder adapted from PitVQA; compares frame and video inputs on two mitral-valve datasets. No interactive retrieval; QA annotations and implementation not verified. | — | [\[Paper\]](https://esc365.escardio.org/journal/110151) |
 | SurGo-R1 / SurGoDB | Contextual Reasoning and Modeling for the Operative Zone in Surgical Videos | arXiv, 2026 | Single-frame cholecystectomy baseline: predicts the operative step, looks up its definition, and localizes the operative zone. The benchmark penalizes correct boxes under the wrong step; no adaptive video retrieval or streaming evaluation. | [🌐 Project](https://github.com/jinlab-imvr/SurGo-R1) | [\[Paper\]](https://arxiv.org/abs/2602.21706v2) |
