@@ -12,13 +12,13 @@ We include systems that decide what evidence to acquire from surgical video, inv
 
 **Link** lists GitHub repositories, datasets, or project pages separately. `—` means no link was verified.
 
-![Bar chart: 11 offline and intraoperative, 2 streaming, 30 benchmarks, 39 related work. Pie chart: 19 with verified open-source licensing, 22 with public code under other or unclear licensing, 41 without verified public code.](assets/scope-overview.svg)
+![Bar chart: 11 offline and intraoperative, 3 streaming, 30 benchmarks, 41 related work. Pie chart: 19 with verified open-source licensing, 23 with public code under other or unclear licensing, 43 without verified public code.](assets/scope-overview.svg)
 
 <sub>Counts are per entry. Open source requires verified public implementation, evaluation, or tool code under an OSI-approved license that applies to that code. A project page, public dataset, or README alone does not count.</sub>
 
 <!-- scope-code-status
 osi-open: ["ORena SAVE FOCUS","SURGENT","SurgMLLM","SurgMotion","Surgical-VQLA","SurgAgent","SurgLaVi / SurgCLIP","SurgQ-VLM","DISCOVR","SurgBoardBench","STABench","ESD-BleedBench","TACTUS","LASANA","Validation Pitfalls","hudini","ESDFusion","SPIRAL","LensNarrate"]
-public-other-or-unclear: ["MONAI Surgical Agent Framework","Surg4D","SurgRAW","SurgCoTBench","EndoSCOP-V","Colon-Bench","PitVQA-Anticipation","SurgBench-P / SurgBench-E","SurgAgent-Track","SUREON","EndoCogniAgent","PitVQA","SurgLQA","SurgViVQA","EndoChat","Surgical-VQA","EndoDiffVQA","SurgClip (keyframe retrieval)","SurgicalVLM-Agent","SAGES CVS Challenge","PercEVA-CVS","MedVidBench / MedGRPO"]
+public-other-or-unclear: ["MONAI Surgical Agent Framework","Surg4D","SurgRAW","SurgCoTBench","EndoSCOP-V","Colon-Bench","PitVQA-Anticipation","SurgBench-P / SurgBench-E","SurgAgent-Track","SUREON","EndoCogniAgent","PitVQA","SurgLQA","SurgViVQA","EndoChat","Surgical-VQA","EndoDiffVQA","SurgClip (keyframe retrieval)","SurgicalVLM-Agent","SAGES CVS Challenge","PercEVA-CVS","MedVidBench / MedGRPO","CARE3R / ESD-Contact"]
 -->
 
 ## 1. Offline and intraoperative agents
@@ -41,6 +41,7 @@ public-other-or-unclear: ["MONAI Surgical Agent Framework","Surg4D","SurgRAW","S
 
 | Short name | Title | Source | Video access / actions | Link | Paper |
 |---|---|---|---|---|---|
+| SurgMotion-V2 | SurgMotion-V2: A Video-Native Paradigm for Hour-Scale Multimodal Surgical Video Understanding | arXiv, 2026 | Maintains compact causal frame memory, waits for relevant evidence and gates narration or answers; no future frames at decision time (§2.1). Rolls back answer tokens and retains narration clauses. No external tool calls; preview weights gated, V2 code not verified. | [🌐 Project](https://surgmotion.cares-copilot.com/v2/index.html) | [\[Paper\]](https://arxiv.org/abs/2612.44131) |
 | SurgStream | A Workflow-Anchored Proactive Streaming Framework and Benchmark for Real-Time Surgical Video Understanding | arXiv, 2026 | Writes workflow memory and decides whether to answer or alert; at inference the visual window ends at the current frame (§2). | — | [\[Paper\]](https://arxiv.org/html/2611.01982v1) |
 | SurgStreamer | Proactive, Request-Driven Monitoring of Surgical Video Streams with Structured State and a Reusable Reasoning Layer | arXiv, 2026 | Compiles monitoring requests, keeps an event log, and emits alerts using only frames observed by decision time (§3.1). | — | [\[Paper\]](https://arxiv.org/html/2610.21895v2) |
 
@@ -83,6 +84,8 @@ public-other-or-unclear: ["MONAI Surgical Agent Framework","Surg4D","SurgRAW","S
 
 | Short name | Title | Source | Why it is useful | Link | Paper |
 |---|---|---|---|---|---|
+| CARE3R / ESD-Contact | CARE3R: Contact-Aware Feed-Forward 3D Reconstruction for Surgical Endoscopy | arXiv, 2026 | Estimates metric geometry, camera pose and instrument masks from monocular RGB windows. Ex-vivo contact/hover benchmark uses annotated tips and masks; conventional depth metrics miss local clearance errors. Public code, licensing pending; not a causal agent. | [💻 GitHub](https://github.com/BeileiCui/CARE3R) · [📦 Data](https://huggingface.co/datasets/BeileiCui/ESD-Contact) · [🌐 Project](https://beileicui.github.io/CARE3R/) | [\[Paper\]](https://arxiv.org/abs/2612.37408) |
+| SurgSmart-LH | Artificial intelligence for real-time surgical phase recognition in laparoscopic hepatectomy | Artificial Intelligence Surgery, 2026 | Hiera with preceding-phase fusion produces nine-phase predictions and postoperative timelines; reports intraoperative overlay with 98 ms mean inference latency. Single-center test (15 cases); other platform tools not validated by this study. Public code not verified. | — | [\[Paper\]](https://doi.org/10.20517/ais.2026.98) |
 | ESDFusion | Generative Diffusion Modeling for Phase Recognition and Prediction in Endoscopic Submucosal Dissection | Advanced Science, 2026 | Predicts future surgical phases with a diffusion decoder conditioned on observed history. Prospective 1 fps evaluation uses up to 1,024 past observations (§5.7); phase forecasting, not active evidence acquisition or an alerting agent. | [💻 GitHub](https://github.com/Zxnyyyyy/ESDFusion) | [\[Paper\]](https://doi.org/10.1002/advs.79377) |
 | hudini | hudini: Recovering da Vinci Xi System State from the Heads-Up Display in Surgical Video | AE-CAI (MICCAI Workshop), 2026 | Extracts timestamped instrument identities, arm activity and pedal events from visible Xi overlays using OCR, detection and correction rules. Retrospective metadata tool; not a general video-QA agent. | [💻 GitHub](https://github.com/claasdeboer/hudini) · [📦 Data](https://huggingface.co/datasets/nct-tso/hudini-annotations) | [\[Paper\]](https://arxiv.org/abs/2612.30969) |
 | SurgTTE | SurgTTE: Distributional Time-to-Event Modeling for Online Surgical Workflow Anticipation | WACV 2027 (accepted) | Predicts the next step and a distribution over transition times from a fixed clip ending at the current frame (§3.1); confidence supports selective prediction. Forecasting component, not an active evidence or alerting agent. | — | [\[Paper\]](https://arxiv.org/abs/2612.26170) |
