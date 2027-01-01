@@ -12,7 +12,7 @@ We include systems that decide what evidence to acquire from surgical video, inv
 
 **Link** lists GitHub repositories, datasets, or project pages separately. `—` means no link was verified.
 
-![Bar chart: 11 offline and intraoperative, 3 streaming, 31 benchmarks, 42 related work. Pie chart: 19 with verified open-source licensing, 24 with public code under other or unclear licensing, 44 without verified public code.](assets/scope-overview.svg)
+![Bar chart: 11 offline and intraoperative, 3 streaming, 31 benchmarks, 43 related work. Pie chart: 19 with verified open-source licensing, 24 with public code under other or unclear licensing, 45 without verified public code.](assets/scope-overview.svg)
 
 <sub>Counts are per entry. Open source requires verified public implementation, evaluation, or tool code under an OSI-approved license that applies to that code. A project page, public dataset, or README alone does not count.</sub>
 
@@ -85,6 +85,7 @@ public-other-or-unclear: ["MONAI Surgical Agent Framework","Surg4D","SurgRAW","S
 
 | Short name | Title | Source | Why it is useful | Link | Paper |
 |---|---|---|---|---|---|
+| CPV | Cross-Patient Concept Views for Surgical Vision Encoders | arXiv, 2026 | Measures cross-case concept similarity against same-video appearance, then fine-tunes encoders with narration-matched clips from different videos and uploaders. Recognition and few-label probes, not a tool-using agent; public code not verified. | — | [\[Paper\]](https://arxiv.org/abs/2612.46327) |
 | ESD Anatomy Segmentation | Development and multicenter validation of an artificial intelligence-based segmentation model for endoscopic submucosal dissection (with video) | npj Gut and Liver, 2026 | nnU-Net with temporal smoothing segments vessels, tissue, and instruments; offline validation on 256 clips from 62 patients includes event detection and onset-to-detection time. No clinical deployment or verified causal smoothing; code and dataset not public. | — | [\[Paper\]](https://doi.org/10.1038/s44355-026-00089-5) |
 | CARE3R / ESD-Contact | CARE3R: Contact-Aware Feed-Forward 3D Reconstruction for Surgical Endoscopy | arXiv, 2026 | Estimates metric geometry, camera pose and instrument masks from monocular RGB windows. Ex-vivo contact/hover benchmark uses annotated tips and masks; conventional depth metrics miss local clearance errors. Public code, licensing pending; not a causal agent. | [💻 GitHub](https://github.com/BeileiCui/CARE3R) · [📦 Data](https://huggingface.co/datasets/BeileiCui/ESD-Contact) · [🌐 Project](https://beileicui.github.io/CARE3R/) | [\[Paper\]](https://arxiv.org/abs/2612.37408) |
 | SurgSmart-LH | Artificial intelligence for real-time surgical phase recognition in laparoscopic hepatectomy | Artificial Intelligence Surgery, 2026 | Hiera with preceding-phase fusion produces nine-phase predictions and postoperative timelines; reports intraoperative overlay with 98 ms mean inference latency. Single-center test (15 cases); other platform tools not validated by this study. Public code not verified. | — | [\[Paper\]](https://doi.org/10.20517/ais.2026.98) |
